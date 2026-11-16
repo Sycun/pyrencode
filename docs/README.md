@@ -32,7 +32,7 @@ many cases it\'s even better.
 [licence_url]: https://pyrencode.readthedocs.io/en/stable/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/pyrencode/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/pyrencode
-[readthedocs_badge]: https://readthedocs.org/projects/pyrencode/badge/?version=latest
+[readthedocs_badge]: https://app.readthedocs.org/projects/pyrencode/badge/?version=latest
 [readthedocs_url]: https://pyrencode.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/pyrencode
 [pypi_url]: https://pypi.org/project/pyrencode
